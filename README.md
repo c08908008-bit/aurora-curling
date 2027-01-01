@@ -13,3 +13,7 @@ to sweep, M mutes.
 
 Built with an AI coding agent for the make.fun "Make the best curling
 game" bounty. MIT licensed.
+
+[![make.fun bounty](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/c08908008-bit/aurora-curling/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/c08908008-bit/aurora-curling/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
